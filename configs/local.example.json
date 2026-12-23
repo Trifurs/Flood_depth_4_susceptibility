@@ -1,0 +1,7 @@
+{
+  "data_base": "data/05_experiments",
+  "project": "data/source_project",
+  "output": "runs/europe",
+  "replay_data": "data/derived_data.zip",
+  "threads": 4
+}

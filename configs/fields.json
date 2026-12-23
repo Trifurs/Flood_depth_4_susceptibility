@@ -1,0 +1,47 @@
+{
+  "core": [
+    "HAND_HS10",
+    "Elev_m",
+    "SOC_0_5",
+    "UPA_cell_max",
+    "Clay_0_5",
+    "TRI_500m",
+    "Curv_mean",
+    "TWI_proxy",
+    "TPI_500m",
+    "CFVO_0_5",
+    "Silt_0_5",
+    "HAND_fstd3"
+  ],
+  "categorical": [
+    "C3S_mode"
+  ],
+  "alternatives": [
+    "H03_rdist",
+    "H04_UPA",
+    "slope_deg",
+    "DD_10",
+    "TWI_ACA",
+    "C3S_cropland_pct",
+    "C3S_tree_pct",
+    "C3S_wetland_pct",
+    "C3S_urban_pct",
+    "C3S_water_pct"
+  ],
+  "coverage_flags": [
+    "north60",
+    "land_dem_fraction",
+    "HAND_neg_fraction",
+    "HAND_valid",
+    "MERIT_valid",
+    "clay_valid_fraction"
+  ],
+  "coarse_context": [
+    "BIO01_MAT",
+    "BIO04_Tseas",
+    "BIO12_MAP",
+    "BIO15_Pseas",
+    "Rx5_pre15_cv",
+    "H05_Rx5day"
+  ]
+}

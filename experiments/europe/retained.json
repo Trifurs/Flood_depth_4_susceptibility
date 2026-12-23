@@ -1,0 +1,21 @@
+[
+  "HAND_HS10",
+  "BIO01_MAT",
+  "BIO04_Tseas",
+  "Elev_m",
+  "BIO12_MAP",
+  "BIO15_Pseas",
+  "UPA_cell_max",
+  "Rx5_pre15_cv",
+  "Clay_0_5",
+  "H05_Rx5day",
+  "CFVO_0_5",
+  "Silt_0_5",
+  "TWI_proxy",
+  "TPI_500m",
+  "C3S_cropland_pct",
+  "C3S_tree_pct",
+  "C3S_wetland_pct",
+  "C3S_urban_pct",
+  "C3S_water_pct"
+]
